@@ -51,7 +51,7 @@ El proyecto incluye un archivo `.sql` con toda la estructura de la base de datos
 
 Para importarlo:
 
-- Ir a:
+- Ir  a:
 
 ```text
 Server > Data Import
